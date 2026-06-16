@@ -160,3 +160,4 @@ app/
 ## 📄 License
 
 MIT — free to use for client projects.
+"# stripe-marketplace" 
